@@ -1,0 +1,8 @@
+{
+  "name": "roast-and-raha-worcester",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Roast & Raha — Worcester MA Turkish coffee shop site",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" }
+}

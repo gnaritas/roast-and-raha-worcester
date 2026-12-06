@@ -1,0 +1,75 @@
+{
+ "slug": "roast-and-raha-worcester",
+ "biz": "Roast & Raha",
+ "detail_name": "Roast \\u0026 Raha",
+ "matched_name": "Roast & Raha",
+ "matched_addr": "9 Stafford St, Worcester, MA 01603",
+ "fid": "0x89e40597d69bbeb1:0x9e56d0aa9f1624d3",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-05T16:16:14-0800",
+ "count": 6,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcfrDhuc1xE_RU63y8YbxvOUKeC_aeHy3euZLvA_IbIryi6SWPlCMIoAB2WdPqbHhz9NU9x89NWg5aml7kEJQfB6cQ2_tEGwrmKZc6tusKtjIaO63ItH3FfEwRQF0SMMxlUVPnJLEN3_EU=w900-h675-p-k-no",
+   "bytes": 137508,
+   "w": 900,
+   "h": 675,
+   "sha256": "698e08dd4c004d98",
+   "alt": "Roast & Raha storefront at 9 Stafford St, Worcester \u2014 sign reads Fresh Nuts \u00b7 Coffee \u00b7 Treats"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcCIZZjFrXr30ZOyYRtAQVEk1LuDPDvYzQnM1uf9T3V47W7gvdBFDDQU7RgvImjTEaICscFvai4TF7XOoM-S040Mm2ingaKHbs9CFcwWH9BDPwxQxunHPXMjJKZcohwz9RMavnHJmJKyuI=w900-h675-p-k-no",
+   "bytes": 37121,
+   "w": 900,
+   "h": 675,
+   "sha256": "20cbb6eacb16605a",
+   "alt": "Roast & Raha interior wall sign \u2014 'Roast &' with the Arabic word Raha"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdQAfllxhPA4ieWqOmfFQ8GQYqf7UdKj5P9hsNHh4dL8fbxErfy0sjy0W3szDC2MSgxpeyc36EHeQ8KH0KaAs0KdW6htHJHNOh_fc6ahKNSIQzh6bmSWlbONEF-OqbjO76l1WcsT85DC8M=w900-h675-p-k-no",
+   "bytes": 131699,
+   "w": 900,
+   "h": 675,
+   "sha256": "7d811d4730c34f3a",
+   "alt": "Display case of baklava and Turkish delights at Roast & Raha"
+  },
+  {
+   "file": "photo-6.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLePBW9VO7VZBKIuwnBk9OiTfJzjR73RGHunQY4ZdV0gbBLtWNqHZhQ3E0oLTH2j8fzycSJFW7ICeQmKza-LYqdnP4fP8gNPvfh-jlC44BYz6eLUlYyob_nXlDiE_Lh1OI_BFwhZOZmmR8Se=w900-h675-p-k-no",
+   "bytes": 135986,
+   "w": 760,
+   "h": 570,
+   "sha256": "c33155875b4bb377",
+   "alt": "Roasted nuts and toppings bar inside Roast & Raha"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcPeFLW00rROcGnZuITsp6SahS5tTVHYjcadORu20JOmG7_chOp43gEQ6br97gVvRmftaG_ybS0c0al1kFmP7wg-xUvo9_MvsF_w0zqpb_2eRNoo8chI3JaLs-EIDlnIrH1eO9tL8K53nvK=w900-h675-p-k-no",
+   "bytes": 124339,
+   "w": 760,
+   "h": 570,
+   "sha256": "3e2d99f261feca2c",
+   "alt": "Takeout container of Middle Eastern sweets from Roast & Raha"
+  },
+  {
+   "file": "photo-5.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLejI0WZ5EPb5DKpblt4IaAtRgs64bujwUEVVPpOFxumTaLNVKwvL5td570KOi25C15JT4xDaKqob4g6aixF0nh7HKHZNotq_uswb1W2-ZjiyMkDHUxzXRCSjuWA-tHl2KCMc8arEqk6ZEZ3=w900-h675-p-k-no",
+   "bytes": 120498,
+   "w": 760,
+   "h": 570,
+   "sha256": "6e1d10da314139d3",
+   "alt": "Shelves of treats inside Roast & Raha"
+  }
+ ],
+ "photos_available_on_listing": 10,
+ "trimmed_to_150kb": "2026-12-05",
+ "publish_set": [
+  "photo-1.jpg",
+  "photo-4.jpg",
+  "photo-3.jpg",
+  "photo-6.jpg"
+ ]
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://roast-and-raha-worcester-demo.up.railway.app/sitemap.xml
