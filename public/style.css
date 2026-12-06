@@ -108,3 +108,12 @@ form.contact textarea{min-height:130px;resize:vertical}
 .pagehead p{color:#d8c6a8;margin:8px 0 0;max-width:64ch}
 .crumb{font-size:.85rem;color:#6b563e;margin:18px 0 0}
 .crumb a{color:var(--copper-deep);text-decoration:none}
+
+/* gallery (shop_photos_inject gph-sec) */
+.gph { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+.gph figure { margin: 0; }
+.gph img { width: 100%; height: auto; border-radius: 10px; display: block; }
+.gph figcaption { font-size: 0.85em; color: #6d6a64; margin-top: 6px; }
+@media (max-width: 640px) { .gph { grid-template-columns: 1fr; } }
+.skip { position: absolute; left: -9999px; }
+.skip:focus { left: 8px; top: 8px; background: #c96f2f; color: #fff; padding: 8px 14px; z-index: 99; border-radius: 8px; }
